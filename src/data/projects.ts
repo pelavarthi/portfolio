@@ -10,6 +10,13 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "Prediction Market",
+    description:
+      "Kalshi-style prediction market in Go: binary event markets priced by an LMSR automated market maker that moves the line with order flow, live cash-out before settlement, server-sent-events live prices, a REST API for markets, orders, positions, and cash-out, JSON snapshot persistence so the book survives a restart, per-user exposure limits, and a CLI demo client, plus an end-to-end demo that checks every dollar reconciles.",
+    tags: ["Go", "LMSR", "Market Making", "Real-Time", "SSE"],
+    githubUrl: "https://github.com/pelavarthi/prediction-market",
+  },
+  {
     title: "RAG from Scratch",
     description:
       "Retrieval-augmented generation in Python + Go, built from scratch: document ingestion with sentence, recursive, and semantic chunking plus dedup, a pluggable embedding interface with a hashing baseline, in-memory vector search with cosine similarity, hybrid BM25 + vector search fused by reciprocal rank, MMR reranking, cited answer generation with verified citations, a golden-Q&A eval harness, incremental indexing with a file watcher, and a Go retrieval API server with a from-scratch HNSW index, query caching, rate limiting, and API keys, plus benchmarks and a tuning sweep.",
