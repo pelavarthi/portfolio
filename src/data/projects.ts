@@ -10,6 +10,13 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "LLM Eval Platform",
+    description:
+      "LLM eval platform in Python: golden datasets with schema validation, a runner with pluggable models, scorers for exact match, word overlap, and an LLM judge, prompt regression tests that fail when a prompt change makes answers worse, side-by-side model and prompt comparisons with Markdown and HTML reports, judge calibration against human labels with Cohen's kappa, and per-run cost and latency tracking with budget caps, plus an end-to-end demo that checks every guarantee.",
+    tags: ["Python", "LLM Eval", "Prompt Regression", "LLM Judge", "Calibration"],
+    githubUrl: "https://github.com/pelavarthi/llm-eval-platform",
+  },
+  {
     title: "Prediction Market",
     description:
       "Kalshi-style prediction market in Go: binary event markets priced by an LMSR automated market maker that moves the line with order flow, live cash-out before settlement, server-sent-events live prices, a REST API for markets, orders, positions, and cash-out, JSON snapshot persistence so the book survives a restart, per-user exposure limits, and a CLI demo client, plus an end-to-end demo that checks every dollar reconciles.",
