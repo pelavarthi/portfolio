@@ -10,6 +10,13 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "Real-Time Voice Agent Pipeline",
+    description:
+      "Real-time voice agent pipeline in Python: microphone capture through a ring buffer, energy-based voice activity detection, streaming speech-to-text with fake and Whisper adapters, an LLM turn loop with conversation state, text-to-speech with fake and OpenAI adapters, a WebSocket audio server so a browser can stream mic audio, barge-in that stops the reply when you start talking, turn-taking polish with endpoint tuning and backchannels, per-call memory that remembers facts about you, weather and time tools the agent speaks back, and benchmarks for every stage against an 800 ms latency budget, plus an end-to-end demo that checks every guarantee.",
+    tags: ["Python", "Streaming STT", "WebSocket", "LLM", "Barge-In"],
+    githubUrl: "https://github.com/pelavarthi/voice-agent-pipeline",
+  },
+  {
     title: "LLM Eval Platform",
     description:
       "LLM eval platform in Python: golden datasets with schema validation, a runner with pluggable models, scorers for exact match, word overlap, and an LLM judge, prompt regression tests that fail when a prompt change makes answers worse, side-by-side model and prompt comparisons with Markdown and HTML reports, judge calibration against human labels with Cohen's kappa, and per-run cost and latency tracking with budget caps, plus an end-to-end demo that checks every guarantee.",
