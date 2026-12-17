@@ -10,6 +10,13 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "Fantasy Lineup Optimizer",
+    description:
+      "Daily-fantasy lineup optimizer in Python: DraftKings-style contest model with 9 slots and a $50,000 salary cap, CSV projection ingestion with line-numbered validation, an exact branch-and-bound search with dominated-player pruning and a salary-priced upper bound, diverse lineup building under max-overlap and exposure caps, ownership-adjusted contrarian scoring for tournaments, locked and banned players with salary floor and per-team limits, backtesting against historical slates with projection error and regret versus the hindsight lineup, and a CLI plus a self-checking demo on a sample slate.",
+    tags: ["Python", "Branch and Bound", "Optimization", "DFS", "Backtesting"],
+    githubUrl: "https://github.com/pelavarthi/fantasy-lineup-optimizer",
+  },
+  {
     title: "Real-Time Voice Agent Pipeline",
     description:
       "Real-time voice agent pipeline in Python: microphone capture through a ring buffer, energy-based voice activity detection, streaming speech-to-text with fake and Whisper adapters, an LLM turn loop with conversation state, text-to-speech with fake and OpenAI adapters, a WebSocket audio server so a browser can stream mic audio, barge-in that stops the reply when you start talking, turn-taking polish with endpoint tuning and backchannels, per-call memory that remembers facts about you, weather and time tools the agent speaks back, and benchmarks for every stage against an 800 ms latency budget, plus an end-to-end demo that checks every guarantee.",
