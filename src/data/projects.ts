@@ -10,6 +10,13 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "Odds Arbitrage Finder",
+    description:
+      "Live odds aggregator and arbitrage finder in Go with Python backtesting: pluggable bookmaker providers behind a resilience layer (retries with backoff and jitter, rate-limit spacing, circuit breaker), polling into an in-memory market store with stale-price exclusion, multi-book best-price comparison against no-vig consensus probabilities, two-way and three-way arbitrage detection with the stake split that equalizes payouts, threshold alerting with dedupe and cooldown, fractional Kelly staking against a tracked bankroll, append-only JSONL persistence with crash-tolerant restore, a read-only CLI for markets, arbitrages, and daily reports, episode-based backtest replay, and benchmarks scored against planted arbitrages, plus a self-checking demo.",
+    tags: ["Go", "Python", "Arbitrage", "Kelly Criterion", "Backtesting"],
+    githubUrl: "https://github.com/pelavarthi/odds-arbitrage-finder",
+  },
+  {
     title: "Fantasy Lineup Optimizer",
     description:
       "Daily-fantasy lineup optimizer in Python: DraftKings-style contest model with 9 slots and a $50,000 salary cap, CSV projection ingestion with line-numbered validation, an exact branch-and-bound search with dominated-player pruning and a salary-priced upper bound, diverse lineup building under max-overlap and exposure caps, ownership-adjusted contrarian scoring for tournaments, locked and banned players with salary floor and per-team limits, backtesting against historical slates with projection error and regret versus the hindsight lineup, and a CLI plus a self-checking demo on a sample slate.",
